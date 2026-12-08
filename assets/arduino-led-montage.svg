@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-labelledby="title description">
+  <title id="title">Montage Arduino UNO à LED simulé sous Proteus</title>
+  <desc id="description">Une carte Arduino UNO commande cinq groupes de quatre LED à travers des résistances de 220 ohms. Les sorties utilisées sont les broches numériques 9 à 13.</desc>
+  <defs>
+    <linearGradient id="background" x2="0" y2="1">
+      <stop stop-color="#13243a"/>
+      <stop offset="1" stop-color="#0b1424"/>
+    </linearGradient>
+    <linearGradient id="board" x2="1" y2="1">
+      <stop stop-color="#159c9c"/>
+      <stop offset="1" stop-color="#126e7a"/>
+    </linearGradient>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="720" rx="26" fill="url(#background)"/>
+  <circle cx="1080" cy="80" r="220" fill="#55d6c2" opacity=".045"/>
+  <text x="54" y="58" fill="#55d6c2" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="3">PROTEUS · ARDUINO UNO</text>
+  <text x="54" y="100" fill="#f3f6fb" font-family="Arial,sans-serif" font-size="28" font-weight="700">Commande séquentielle de LED</text>
+  <text x="54" y="128" fill="#a8b7cc" font-family="Arial,sans-serif" font-size="15">Cinq sorties numériques · quatre LED par sortie · résistances de 220 Ω</text>
+
+  <rect x="48" y="164" width="370" height="498" rx="20" fill="#102237" stroke="#28425a"/>
+  <rect x="83" y="222" width="300" height="386" rx="22" fill="url(#board)" stroke="#55d6c2" stroke-opacity=".65" stroke-width="2"/>
+  <rect x="110" y="245" width="62" height="74" rx="9" fill="#1b3045"/>
+  <circle cx="141" cy="282" r="13" fill="#091522" stroke="#86a1b5" stroke-width="3"/>
+  <rect x="208" y="244" width="113" height="74" rx="8" fill="#1b3045"/>
+  <rect x="222" y="258" width="85" height="46" rx="4" fill="#0b1725"/>
+  <path d="M215 330h58v53h-58z" fill="#14273b" stroke="#82a0b7"/>
+  <path d="M286 330h42v53h-42z" fill="#14273b" stroke="#82a0b7"/>
+  <text x="233" y="283" fill="#84d9e3" font-family="Arial,sans-serif" font-size="14" font-weight="700">ATmega328P</text>
+  <text x="130" y="413" fill="#e9fbff" font-family="Arial,sans-serif" font-size="24" font-weight="700">ARDUINO</text>
+  <text x="159" y="441" fill="#d0edf1" font-family="Arial,sans-serif" font-size="19">UNO</text>
+  <text x="120" y="471" fill="#d0edf1" font-family="Arial,sans-serif" font-size="13">Simulation du programme TP8</text>
+  <text x="112" y="548" fill="#b9d1db" font-family="Arial,sans-serif" font-size="12">SORTIES NUMÉRIQUES</text>
+  <path d="M352 172v454" stroke="#15324a" stroke-width="13" stroke-linecap="round"/>
+
+  <g font-family="Arial,sans-serif" font-size="13" font-weight="700" text-anchor="middle">
+    <g fill="#eaf7ff">
+      <circle cx="352" cy="204" r="4" fill="#f3f6fb"/><text x="337" y="208">9</text>
+      <circle cx="352" cy="294" r="4" fill="#f3f6fb"/><text x="337" y="298">10</text>
+      <circle cx="352" cy="384" r="4" fill="#f3f6fb"/><text x="337" y="388">11</text>
+      <circle cx="352" cy="474" r="4" fill="#f3f6fb"/><text x="337" y="478">12</text>
+      <circle cx="352" cy="564" r="4" fill="#f3f6fb"/><text x="337" y="568">13</text>
+    </g>
+  </g>
+
+  <g font-family="Arial,sans-serif">
+    <g transform="translate(0 164)">
+      <rect x="448" y="0" width="704" height="80" rx="12" fill="#14263a" stroke="#2b4056"/>
+      <text x="470" y="25" fill="#55d6c2" font-size="13" font-weight="700">BROCHE 9</text>
+      <path d="M352 40H472M472 21V59M472 21H515M472 34H515M472 47H515M472 60H515" fill="none" stroke="#55d6c2" stroke-width="2"/>
+      <g fill="none" stroke="#a8b7cc" stroke-width="2">
+        <path d="M515 21h28l6-5 10 10 10-10 10 10 10-10 8 5h24M515 34h28l6-5 10 10 10-10 10 10 10-10 8 5h24M515 47h28l6-5 10 10 10-10 10 10 10-10 8 5h24M515 60h28l6-5 10 10 10-10 10 10 10-10 8 5h24"/>
+      </g>
+      <text x="564" y="13" fill="#9fb0c4" font-size="9">220 Ω</text>
+      <text x="564" y="40" fill="#9fb0c4" font-size="9">220 Ω</text>
+      <text x="564" y="53" fill="#9fb0c4" font-size="9">220 Ω</text>
+      <text x="564" y="73" fill="#9fb0c4" font-size="9">220 Ω</text>
+      <path d="M611 21h58M611 34h58M611 47h58M611 60h58" stroke="#68829a" stroke-width="2"/>
+      <g fill="#18324a" stroke="#63c7ff" stroke-width="3">
+        <circle cx="688" cy="21" r="8"/><circle cx="688" cy="34" r="8"/><circle cx="688" cy="47" r="8"/><circle cx="688" cy="60" r="8"/>
+      </g>
+      <path d="M696 21h40M696 34h40M696 47h40M696 60h40M736 15v52" fill="none" stroke="#68829a" stroke-width="2"/>
+      <text x="775" y="45" fill="#9fb0c4" font-size="12">4 LED bleues</text>
+    </g>
+    <g transform="translate(0 254)">
+      <rect x="448" y="0" width="704" height="80" rx="12" fill="#14263a" stroke="#2b4056"/>
+      <text x="470" y="25" fill="#55d6c2" font-size="13" font-weight="700">BROCHE 10</text>
+      <path d="M352 40H472M472 21V59M472 21H515M472 34H515M472 47H515M472 60H515" fill="none" stroke="#55d6c2" stroke-width="2"/>
+      <g fill="none" stroke="#a8b7cc" stroke-width="2">
+        <path d="M515 21h28l6-5 10 10 10-10 10 10 10-10 8 5h24M515 34h28l6-5 10 10 10-10 10 10 10-10 8 5h24M515 47h28l6-5 10 10 10-10 10 10 10-10 8 5h24M515 60h28l6-5 10 10 10-10 10 10 10-10 8 5h24"/>
+      </g>
+      <text x="564" y="13" fill="#9fb0c4" font-size="9">220 Ω</text><text x="564" y="40" fill="#9fb0c4" font-size="9">220 Ω</text><text x="564" y="53" fill="#9fb0c4" font-size="9">220 Ω</text><text x="564" y="73" fill="#9fb0c4" font-size="9">220 Ω</text>
+      <path d="M611 21h58M611 34h58M611 47h58M611 60h58" stroke="#68829a" stroke-width="2"/>
+      <g fill="#18324a" stroke="#fb923c" stroke-width="3"><circle cx="688" cy="21" r="8"/><circle cx="688" cy="34" r="8"/><circle cx="688" cy="47" r="8"/><circle cx="688" cy="60" r="8"/></g>
+      <path d="M696 21h40M696 34h40M696 47h40M696 60h40M736 15v52" fill="none" stroke="#68829a" stroke-width="2"/>
+      <text x="775" y="45" fill="#9fb0c4" font-size="12">4 LED orange</text>
+    </g>
+    <g transform="translate(0 344)">
+      <rect x="448" y="0" width="704" height="80" rx="12" fill="#14263a" stroke="#2b4056"/>
+      <text x="470" y="25" fill="#55d6c2" font-size="13" font-weight="700">BROCHE 11</text>
+      <path d="M352 40H472M472 21V59M472 21H515M472 34H515M472 47H515M472 60H515" fill="none" stroke="#55d6c2" stroke-width="2"/>
+      <g fill="none" stroke="#a8b7cc" stroke-width="2">
+        <path d="M515 21h28l6-5 10 10 10-10 10 10 10-10 8 5h24M515 34h28l6-5 10 10 10-10 10 10 10-10 8 5h24M515 47h28l6-5 10 10 10-10 10 10 10-10 8 5h24M515 60h28l6-5 10 10 10-10 10 10 10-10 8 5h24"/>
+      </g>
+      <text x="564" y="13" fill="#9fb0c4" font-size="9">220 Ω</text><text x="564" y="40" fill="#9fb0c4" font-size="9">220 Ω</text><text x="564" y="53" fill="#9fb0c4" font-size="9">220 Ω</text><text x="564" y="73" fill="#9fb0c4" font-size="9">220 Ω</text>
+      <path d="M611 21h58M611 34h58M611 47h58M611 60h58" stroke="#68829a" stroke-width="2"/>
+      <g fill="#18324a" stroke="#fb5964" stroke-width="3"><circle cx="688" cy="21" r="8"/><circle cx="688" cy="34" r="8"/><circle cx="688" cy="47" r="8"/><circle cx="688" cy="60" r="8"/></g>
+      <path d="M696 21h40M696 34h40M696 47h40M696 60h40M736 15v52" fill="none" stroke="#68829a" stroke-width="2"/>
+      <text x="775" y="45" fill="#9fb0c4" font-size="12">4 LED rouges</text>
+    </g>
+    <g transform="translate(0 434)">
+      <rect x="448" y="0" width="704" height="80" rx="12" fill="#14263a" stroke="#2b4056"/>
+      <text x="470" y="25" fill="#55d6c2" font-size="13" font-weight="700">BROCHE 12</text>
+      <path d="M352 40H472M472 21V59M472 21H515M472 34H515M472 47H515M472 60H515" fill="none" stroke="#55d6c2" stroke-width="2"/>
+      <g fill="none" stroke="#a8b7cc" stroke-width="2">
+        <path d="M515 21h28l6-5 10 10 10-10 10 10 10-10 8 5h24M515 34h28l6-5 10 10 10-10 10 10 10-10 8 5h24M515 47h28l6-5 10 10 10-10 10 10 10-10 8 5h24M515 60h28l6-5 10 10 10-10 10 10 10-10 8 5h24"/>
+      </g>
+      <text x="564" y="13" fill="#9fb0c4" font-size="9">220 Ω</text><text x="564" y="40" fill="#9fb0c4" font-size="9">220 Ω</text><text x="564" y="53" fill="#9fb0c4" font-size="9">220 Ω</text><text x="564" y="73" fill="#9fb0c4" font-size="9">220 Ω</text>
+      <path d="M611 21h58M611 34h58M611 47h58M611 60h58" stroke="#68829a" stroke-width="2"/>
+      <g fill="#18324a" stroke="#a78bfa" stroke-width="3"><circle cx="688" cy="21" r="8"/><circle cx="688" cy="34" r="8"/><circle cx="688" cy="47" r="8"/><circle cx="688" cy="60" r="8"/></g>
+      <path d="M696 21h40M696 34h40M696 47h40M696 60h40M736 15v52" fill="none" stroke="#68829a" stroke-width="2"/>
+      <text x="775" y="45" fill="#9fb0c4" font-size="12">4 LED multicolores</text>
+    </g>
+    <g transform="translate(0 524)">
+      <rect x="448" y="0" width="704" height="80" rx="12" fill="#14263a" stroke="#2b4056"/>
+      <text x="470" y="25" fill="#55d6c2" font-size="13" font-weight="700">BROCHE 13</text>
+      <path d="M352 40H472M472 21V59M472 21H515M472 34H515M472 47H515M472 60H515" fill="none" stroke="#55d6c2" stroke-width="2"/>
+      <g fill="none" stroke="#a8b7cc" stroke-width="2">
+        <path d="M515 21h28l6-5 10 10 10-10 10 10 10-10 8 5h24M515 34h28l6-5 10 10 10-10 10 10 10-10 8 5h24M515 47h28l6-5 10 10 10-10 10 10 10-10 8 5h24M515 60h28l6-5 10 10 10-10 10 10 10-10 8 5h24"/>
+      </g>
+      <text x="564" y="13" fill="#9fb0c4" font-size="9">220 Ω</text><text x="564" y="40" fill="#9fb0c4" font-size="9">220 Ω</text><text x="564" y="53" fill="#9fb0c4" font-size="9">220 Ω</text><text x="564" y="73" fill="#9fb0c4" font-size="9">220 Ω</text>
+      <path d="M611 21h58M611 34h58M611 47h58M611 60h58" stroke="#68829a" stroke-width="2"/>
+      <g fill="#18324a" stroke="#facc15" stroke-width="3"><circle cx="688" cy="21" r="8"/><circle cx="688" cy="34" r="8"/><circle cx="688" cy="47" r="8"/><circle cx="688" cy="60" r="8"/></g>
+      <path d="M696 21h40M696 34h40M696 47h40M696 60h40M736 15v52" fill="none" stroke="#68829a" stroke-width="2"/>
+      <text x="775" y="45" fill="#9fb0c4" font-size="12">4 LED jaunes</text>
+    </g>
+  </g>
+  <text x="54" y="686" fill="#a8b7cc" font-family="Arial,sans-serif" font-size="14">Allumage séquentiel des sorties 9 → 13, puis retour 13 → 10 · 100 ms par étape</text>
+</svg>

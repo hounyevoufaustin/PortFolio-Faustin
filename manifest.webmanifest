@@ -1,0 +1,27 @@
+{
+  "id": "./",
+  "name": "HOUNYEVOU Z. T. Faustin — Portfolio",
+  "short_name": "Portfolio Faustin",
+  "description": "Portfolio de Faustin : réseaux, sécurité informatique, programmation et projets.",
+  "lang": "fr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0b1424",
+  "theme_color": "#0b1424",
+  "icons": [
+    {
+      "src": "assets/app-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/app-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

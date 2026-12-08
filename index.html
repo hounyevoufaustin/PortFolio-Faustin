@@ -1,0 +1,1083 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <!-- Content Security Policy : seules les ressources du site et le formulaire Formspree sont autorisés -->
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; style-src 'self'; script-src 'self'; img-src 'self' data: https://images.unsplash.com; object-src 'none'; base-uri 'self'; form-action 'self' https://formspree.io">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="description" content="Portfolio de HOUNYEVOU Z. T. Faustin, étudiant en Sécurité des Systèmes et Réseaux Informatiques : réseaux LAN et WAN, bases de données, Arduino, programmation.">
+  <meta name="author" content="HOUNYEVOU Z. T. Faustin">
+  <meta name="theme-color" content="#0b1424">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta property="og:title" content="HOUNYEVOU Z. T. Faustin | Portfolio">
+  <meta property="og:description" content="Étudiant en Sécurité des Systèmes et Réseaux Informatiques : réseaux, bases de données, programmation et Arduino.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/profil.jpeg">
+  <title>HOUNYEVOU Z. T. Faustin | Portfolio</title>
+
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/app-icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/app-icon-180.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Aller au contenu</a>
+
+  <!-- En-tête fixe et navigation -->
+  <header class="site-header">
+    <nav class="nav container" aria-label="Navigation principale">
+      <a href="#accueil" class="logo">HF<span>.</span></a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false"
+              aria-controls="menu" aria-label="Ouvrir le menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-links" id="menu">
+        <li><a href="#apropos">À propos</a></li>
+        <li><a href="#competences">Compétences</a></li>
+        <li><a href="#projets">Projets</a></li>
+        <li><a href="#formations">Formations</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- Accueil -->
+    <section id="accueil" class="hero">
+      <!-- Image générative animée : particules reliées, dessinées par script.js -->
+      <canvas class="art-canvas" data-art="network" aria-hidden="true"></canvas>
+
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Ouvert aux stages, alternances et missions en télétravail</p>
+          <h1>HOUNYEVOU Z. T. <span class="accent">Faustin</span></h1>
+          <p class="subtitle">Étudiant en Sécurité des Systèmes et Réseaux Informatiques</p>
+          <p class="intro">
+            Je configure des réseaux LAN et WAN, je crée des bases de données et je réalise
+            des projets électroniques avec Arduino.
+          </p>
+          <div class="cta">
+            <a href="#projets" class="btn btn-primary">Voir mes projets</a>
+            <a href="#contact" class="btn btn-outline">Me contacter</a>
+            <a class="btn btn-whatsapp" href="https://wa.me/2290157425336?text=Bonjour%20Faustin%2C%20je%20viens%20de%20consulter%20votre%20portfolio%20et%20souhaite%20%C3%A9changer%20avec%20vous.">Écrire sur WhatsApp</a>
+            <a href="assets/cv-faustin-hounyevou.pdf" class="btn btn-outline" download="CV-Faustin-Hounyevou.pdf">Télécharger mon CV (PDF)</a>
+            <button class="btn btn-outline" id="install-app" type="button" hidden>Installer l’application</button>
+          </div>
+        </div>
+
+        <!-- Terminal animé : les lignes sont écrites par script.js -->
+        <div class="terminal">
+          <div class="terminal-bar">
+            <span></span><span></span><span></span>
+            <em>faustin@portfolio:~</em>
+          </div>
+          <div class="terminal-body">
+            <p class="typed cmd">whoami</p>
+            <p class="typed out">HOUNYEVOU Z. T. Faustin</p>
+            <p class="typed cmd">cat formation.txt</p>
+            <p class="typed out">Licence 2 · Sécurité des Systèmes et Réseaux Informatiques</p>
+            <p class="typed cmd">ls competences/</p>
+            <p class="typed out">reseaux/  programmation/  bases-de-donnees/  arduino/  linux/</p>
+            <p class="typed cmd">./statut.sh</p>
+            <p class="typed out">Statut : ouvert aux stages et missions en télétravail</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01. À propos -->
+    <section id="apropos" class="section">
+      <div class="container">
+        <h2 class="section-title"><span>01.</span> À propos</h2>
+        <div class="about reveal">
+          <img class="profile" src="assets/profil.jpeg"
+               alt="Photo de HOUNYEVOU Z. T. Faustin" width="280" height="280">
+          <div>
+            <p>
+              Étudiant en deuxième année de Licence en Sécurité des Systèmes et Réseaux Informatiques,
+              je travaille sur la configuration réseau, la programmation en C, Java et Python,
+              la gestion de bases de données et les systèmes embarqués avec Arduino.
+              Je cherche un stage, une alternance ou une mission en télétravail.
+            </p>
+            <ul class="facts">
+              <li><span>Formation</span>Licence 2, Sécurité des Systèmes et Réseaux Informatiques</li>
+              <li><span>Stage réalisé</span>FECECAM-BÉNIN, du 4 août au 15 septembre 2026. Attestation disponible sur demande.</li>
+              <li><span>Recherche</span>Stage, alternance, support technique ou mission en télétravail</li>
+              <li><span>Localisation</span>Bénin · Fuseau horaire UTC+1</li>
+              <li><span>Langues</span>Français, Anglais</li>
+            </ul>
+
+            <div class="school">
+              <h3>Mon école</h3>
+              <p>
+                <strong>Institut Universitaire Les Cours Sonou (LCS)</strong>, établissement
+                privé d'enseignement supérieur agréé par l'État béninois.
+              </p>
+            </div>
+
+            <div class="school experience">
+              <h3>Stage académique réalisé · Service informatique</h3>
+              <p><strong>FECECAM-BÉNIN</strong>, stage de 6 semaines effectué du 4 août au 15 septembre 2026, sous la supervision de mon maître de stage.</p>
+              <ul>
+                <li><strong>Maintenance :</strong> démontage d'un ordinateur et d'une unité centrale, diagnostic et réparation des pannes matérielles courantes, participation à l'installation et à la configuration de systèmes d'exploitation et de logiciels.</li>
+                <li><strong>Réseau :</strong> participation à la configuration de réseaux LAN et WAN, projet de configuration sous Cisco Packet Tracer, initiation au câblage réseau, assistance au diagnostic des problèmes de connectivité, apprentissage du scan réseau pour identifier les équipements connectés, initiation aux outils de supervision.</li>
+                <li><strong>Sécurité :</strong> chiffrement de disques et de clés USB avec BitLocker, activation et configuration de l'antivirus sur les postes de travail, bonnes pratiques de protection des données.</li>
+                <li><strong>Autres :</strong> création et configuration de machines virtuelles, découverte de logiciels d'analyse de données et de logiciels comptables, rédaction de comptes rendus d'intervention.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02. Compétences -->
+    <section id="competences" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title"><span>02.</span> Compétences</h2>
+
+        <figure class="scene professional-photo reveal">
+          <img
+            src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1600&q=88"
+            alt="Salle informatique professionnelle avec serveurs et équipements réseau"
+            width="1600"
+            height="900"
+            loading="lazy"
+            decoding="async">
+          <figcaption>Infrastructure réseau et systèmes informatiques</figcaption>
+        </figure>
+
+        <div class="skills-grid reveal">
+          <article class="skill-card">
+            <h3>Réseaux</h3>
+            <ul class="tags">
+              <li>Cisco Packet Tracer</li>
+              <li>Configuration LAN</li>
+              <li>Configuration WAN</li>
+              <li>Câblage réseau</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <h3>Sécurité</h3>
+            <ul class="tags">
+              <li>Chiffrement BitLocker</li>
+              <li>Antivirus</li>
+              <li>Protection des données</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <h3>Programmation</h3>
+            <ul class="tags">
+              <li>C</li>
+              <li>Java</li>
+              <li>Python (intermédiaire)</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <h3>Bases de données</h3>
+            <ul class="tags">
+              <li>MySQL</li>
+              <li>PostgreSQL</li>
+              <li>SQL</li>
+              <li>Création de bases de données</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <h3>Systèmes et outils</h3>
+            <ul class="tags">
+              <li>Linux</li>
+              <li>Kali Linux</li>
+              <li>VirtualBox</li>
+              <li>GitHub</li>
+              <li>Maintenance informatique</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <h3>Électronique embarquée</h3>
+            <ul class="tags">
+              <li>Arduino</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <h3>Intelligence artificielle</h3>
+            <ul class="tags">
+              <li>Niveau intermédiaire à avancé</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <h3>Développement web</h3>
+            <ul class="tags">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03. Projets -->
+    <section id="projets" class="section">
+      <div class="container">
+        <h2 class="section-title"><span>03.</span> Projets</h2>
+
+        <div class="filters" role="group" aria-label="Filtrer les projets">
+          <button class="filter is-active" type="button" data-filter="all" aria-pressed="true">Tous</button>
+          <button class="filter" type="button" data-filter="reseau" aria-pressed="false">Réseaux</button>
+          <button class="filter" type="button" data-filter="bdd" aria-pressed="false">Bases de données</button>
+          <button class="filter" type="button" data-filter="arduino" aria-pressed="false">Arduino</button>
+        </div>
+        <p class="filter-status" id="filter-status" role="status" aria-live="polite"></p>
+
+        <div class="projects-grid reveal">
+
+          <article class="project-card project-card--featured" data-category="bdd">
+            <p class="label">Projet personnel · Application en ligne</p>
+            <h3>Best-Quinca — application de gestion de stock</h3>
+            <p>
+              Application web pour suivre les produits et les mouvements de stock, avec une base de
+              données PostgreSQL hébergée sur Neon.
+            </p>
+            <ul class="tags">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+              <li>PostgreSQL</li>
+            </ul>
+            <p class="project-role"><strong>Ma contribution :</strong> conception de l'interface, programmation JavaScript, modélisation de la base et tests des principaux parcours utilisateur.</p>
+            <p class="project-outcome"><strong>Fonctions clés :</strong> gestion des produits, enregistrement des entrées et sorties, consultation des quantités disponibles et de l'historique.</p>
+            <details class="project-content">
+              <summary>Voir les détails du projet</summary>
+              <div class="project-details">
+                <h4>Contexte</h4>
+                <p>Application créée pour remplacer le suivi manuel des mouvements de marchandises et centraliser les données de stock.</p>
+                <h4>Fonctionnalités</h4>
+                <ul>
+                  <li>Ajout et modification des produits avec leurs quantités.</li>
+                  <li>Enregistrement des entrées et sorties de stock.</li>
+                  <li>Calcul des niveaux disponibles et consultation de l'historique.</li>
+                  <li>Connexion à une base PostgreSQL hébergée sur Neon.</li>
+                </ul>
+              </div>
+            </details>
+            <div class="project-links">
+              <a class="btn btn-primary" href="https://gestion-quincaillerie-faustin.netlify.app/" target="_blank" rel="noopener noreferrer">Découvrir la démo en ligne ↗</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="reseau">
+            <p class="label">Projet réalisé pendant mon stage</p>
+            <h3>Simulation réseau LAN/WAN</h3>
+            <p>
+              Maquette Cisco Packet Tracer pour relier plusieurs réseaux locaux dans une architecture
+              étendue et tester leur connectivité.
+            </p>
+            <ul class="tags">
+              <li>Cisco Packet Tracer</li>
+              <li>LAN</li>
+              <li>WAN</li>
+            </ul>
+            <p class="project-outcome"><strong>Travaux :</strong> adressage IP, configuration des routes, tests de connectivité et diagnostic réseau.</p>
+            <details class="project-content">
+              <summary>Voir les détails du projet</summary>
+              <div class="project-details">
+                <h4>Contexte</h4>
+                <p>Simulation d'une infrastructure permettant de relier plusieurs réseaux locaux au moyen d'une architecture WAN.</p>
+                <h4>Travaux réalisés</h4>
+                <ul>
+                  <li>Adressage IP, sous-réseaux et configuration des équipements.</li>
+                  <li>Paramétrage des routes, tests de connectivité et diagnostic.</li>
+                  <li>Vérification des communications entre postes de différents réseaux.</li>
+                  <li>Documentation des choix d'adressage et des résultats obtenus.</li>
+                </ul>
+                <h4>Résultat</h4>
+                <p>Maquette fonctionnelle démontrant l'interconnexion LAN/WAN et les bases du dépannage réseau.</p>
+              </div>
+            </details>
+          </article>
+
+          <article class="project-card" data-category="bdd">
+            <p class="label">Base de données</p>
+            <h3>Conception d’une base de données MySQL</h3>
+            <p>Structuration de données relationnelles avec des tables liées et des règles d’intégrité.</p>
+            <ul class="tags">
+              <li>MySQL</li>
+              <li>SQL</li>
+            </ul>
+            <p class="project-outcome"><strong>Livrables :</strong> schéma relationnel, script SQL, données d’essai et requêtes de consultation.</p>
+            <details class="project-content">
+              <summary>Voir les détails du projet</summary>
+              <div class="project-details">
+                <h4>Contexte</h4>
+                <p>Conception d'une base relationnelle structurée pour stocker et exploiter des données sans duplication inutile.</p>
+                <h4>Travaux réalisés</h4>
+                <ul>
+                  <li>Élaboration du modèle conceptuel et logique des données.</li>
+                  <li>Création des tables, clés primaires, clés étrangères et contraintes.</li>
+                  <li>Insertion de données et réalisation de requêtes SELECT, JOIN et GROUP BY.</li>
+                  <li>Test des règles d'intégrité et vérification des résultats.</li>
+                </ul>
+                <h4>Livrable</h4>
+                <p>Schéma de base de données, script SQL, données d'essai et requêtes documentées.</p>
+              </div>
+            </details>
+          </article>
+
+          <article class="project-card" data-category="arduino">
+            <p class="label">Électronique · Simulation Proteus</p>
+            <h3>Montage Arduino UNO à LED</h3>
+            <p>
+              Circuit à 20 LED pilotées en cinq groupes par une carte Arduino UNO et des
+              résistances de 220 Ω.
+            </p>
+            <ul class="tags">
+              <li>Arduino</li>
+              <li>Proteus</li>
+              <li>LED</li>
+            </ul>
+            <figure class="arduino-preview">
+              <img src="assets/arduino-led-montage.svg" alt="Schéma du montage Arduino UNO : cinq sorties, chacune reliée à quatre LED avec des résistances de 220 ohms.">
+              <figcaption>Schéma du montage : sorties numériques 9 à 13 et cinq groupes de quatre LED.</figcaption>
+            </figure>
+            <div class="arduino-video">
+              <h4>Résultat en simulation</h4>
+              <video controls playsinline preload="metadata" poster="assets/arduino-led-montage.svg" aria-label="Vidéo MP4 de la séquence des LED selon le programme Arduino TP8">
+                <source src="assets/arduino-led-simulation.mp4" type="video/mp4">
+                Ton navigateur ne prend pas en charge la lecture de cette vidéo.
+              </video>
+              <p>Animation du programme TP8, vérifiée sous Proteus : les groupes s’allument sur les broches 9 à 13, puis dans l’ordre inverse, avec un délai de 100 ms par étape.</p>
+            </div>
+            <p class="project-outcome"><strong>Programme :</strong> commande séquentielle des LED en C++ avec Arduino.</p>
+            <details class="project-content">
+              <summary>Voir les détails du projet</summary>
+              <div class="project-details">
+                <h4>Contexte</h4>
+                <p>Montage électronique et simulation Proteus associés au programme TP8 de la formation Arduino.</p>
+                <h4>Composants repérés dans le fichier</h4>
+                <ul>
+                  <li>Carte Arduino UNO basée sur le microcontrôleur ATmega328P.</li>
+                  <li>Vingt LED de plusieurs couleurs, réparties en cinq groupes.</li>
+                  <li>Résistances de 220 Ω et câblage des sorties numériques 9 à 13.</li>
+                  <li>Code source Arduino et fichier HEX utilisés par le projet.</li>
+                </ul>
+                <p class="project-note"><strong>Fonctionnement :</strong> chaque sortie est activée pendant 100 ms ; le programme parcourt les broches 9 à 13, puis revient de 13 à 10 avant de recommencer.</p>
+              </div>
+            </details>
+            <div class="project-links">
+              <a class="btn btn-primary" href="assets/projet-arduino-tp8-complet.zip" download="projet-arduino-tp8-complet.zip">Télécharger le projet complet ↓</a>
+              <a href="assets/arduino-led-simulation.mp4" download="faustin-simulation-arduino-led.mp4">Télécharger la vidéo</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 04. Formations -->
+    <section id="formations" class="section">
+      <div class="container">
+        <h2 class="section-title"><span>04.</span> Formations</h2>
+
+        <figure class="training-portrait reveal">
+          <svg class="training-art" viewBox="0 0 800 430" preserveAspectRatio="xMidYMid slice" role="img" aria-labelledby="training-art-title training-art-description">
+            <defs>
+              <linearGradient id="screen-gradient" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#1c2a3e"/>
+                <stop offset="1" stop-color="#0b1424"/>
+              </linearGradient>
+              <linearGradient id="laptop-gradient" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#a8b8cd"/>
+                <stop offset="1" stop-color="#30435c"/>
+              </linearGradient>
+              <radialGradient id="art-glow">
+                <stop offset="0" stop-color="#55d6c2" stop-opacity=".28"/>
+                <stop offset="1" stop-color="#55d6c2" stop-opacity="0"/>
+              </radialGradient>
+              <clipPath id="screen-clip">
+                <rect x="549" y="226" width="196" height="112" rx="7"/>
+              </clipPath>
+            </defs>
+            <title id="training-art-title">Photo originale de Faustin dans son espace informatique</title>
+            <desc id="training-art-description">La photo originale de Faustin, sans retouche, est intégrée à une scène animée présentant son ordinateur, ses formations et ses compétences.</desc>
+            <circle class="training-glow" cx="402" cy="209" r="202" fill="url(#art-glow)"/>
+            <ellipse cx="400" cy="403" rx="309" ry="18" fill="#080e18" opacity=".5"/>
+            <path class="training-orbit" d="M88 276C39 151 152 33 322 46C491 59 656 53 710 171C753 264 654 357 528 374" fill="none" stroke="#55d6c2" stroke-opacity=".32" stroke-width="2" stroke-dasharray="5 9"/>
+            <circle class="training-orbit-dot" cx="710" cy="171" r="5" fill="#f4b860"/>
+
+            <g class="training-floating-card training-course-card">
+              <rect x="27" y="100" width="190" height="109" rx="14" fill="#17263b" stroke="#30435c" stroke-width="2"/>
+              <circle cx="51" cy="127" r="8" fill="#55d6c2"/>
+              <text x="68" y="132" class="training-label">MES FORMATIONS</text>
+              <text x="48" y="161" class="training-card-text">Python · JavaScript</text>
+              <text x="48" y="183" class="training-card-text">HTML · CSS · IA</text>
+              <path d="M48 194H192" stroke="#30435c" stroke-width="3" stroke-linecap="round"/>
+            </g>
+
+            <g class="training-floating-card training-skill-card">
+              <rect x="584" y="102" width="190" height="109" rx="14" fill="#17263b" stroke="#30435c" stroke-width="2"/>
+              <circle cx="608" cy="129" r="8" fill="#f4b860"/>
+              <text x="625" y="134" class="training-label">MES COMPÉTENCES</text>
+              <text x="605" y="163" class="training-card-text">Réseaux · Sécurité</text>
+              <text x="605" y="185" class="training-card-text">SQL · Arduino</text>
+              <path d="M605 196H749" stroke="#30435c" stroke-width="3" stroke-linecap="round"/>
+            </g>
+
+            <g class="training-person">
+              <image href="assets/faustin-coder.png" x="205" y="-5" width="320" height="367" preserveAspectRatio="xMidYMin meet"/>
+            </g>
+
+            <g class="training-laptop">
+              <rect x="540" y="217" width="214" height="132" rx="11" fill="#17263b" stroke="url(#laptop-gradient)" stroke-width="3"/>
+              <rect x="549" y="226" width="196" height="112" rx="7" fill="url(#screen-gradient)"/>
+              <g clip-path="url(#screen-clip)">
+                <path d="M549 249H745" stroke="#30435c" stroke-width="1"/>
+                <circle cx="563" cy="238" r="3" fill="#f87171"/>
+                <circle cx="574" cy="238" r="3" fill="#fbbf24"/>
+                <circle cx="585" cy="238" r="3" fill="#4ade80"/>
+                <text x="561" y="267" class="training-code"><tspan fill="#55d6c2">const</tspan> projet = 1;</text>
+                <text x="561" y="285" class="training-code"><tspan fill="#f4b860">function</tspan> coder() {</text>
+                <text x="571" y="303" class="training-code">créer(); apprendre();</text>
+                <text x="561" y="321" class="training-code">}<tspan class="training-cursor">▌</tspan></text>
+              </g>
+              <path d="M525 350H769L753 369H541Z" fill="url(#laptop-gradient)"/>
+              <path d="M612 353H684L680 359H616Z" fill="#30435c"/>
+              <path class="training-typing" d="M487 338C510 337 528 345 551 355" fill="none" stroke="#267f72" stroke-width="15" stroke-linecap="round"/>
+              <path class="training-typing training-hand" d="M526 350L556 360" fill="none" stroke="#b87752" stroke-width="10" stroke-linecap="round"/>
+            </g>
+
+            <g class="training-floating-check">
+              <circle cx="545" cy="79" r="25" fill="#17263b" stroke="#55d6c2" stroke-opacity=".45" stroke-width="2"/>
+              <circle cx="545" cy="79" r="17" fill="#55d6c2"/>
+              <path d="M537 79L543 85L554 72" fill="none" stroke="#0b1424" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            </g>
+            <g class="training-sparkles" fill="#f4b860">
+              <path d="M230 218L234 228L244 232L234 236L230 246L226 236L216 232L226 228Z"/>
+              <circle cx="247" cy="72" r="4"/>
+              <circle cx="567" cy="275" r="4"/>
+            </g>
+          </svg>
+          <figcaption class="training-copy">
+            <span class="training-kicker">Formations · compétences · projets</span>
+            <strong>Moi, en train de coder</strong>
+            <p>Ma photo originale s’intègre à une scène animée autour de mon univers : programmation, réseaux, sécurité informatique et apprentissage continu.</p>
+            <span class="training-promise">Apprendre · pratiquer · créer</span>
+          </figcaption>
+        </figure>
+
+        <p class="section-intro">
+          Parcours pratiques pour apprendre à programmer, maîtriser les assistants IA Claude et ChatGPT, et comprendre les bases de la cybersécurité. Chaque formation précise ses prérequis, ses modules, son projet final et ses critères de validation ; les durées sont indicatives.
+        </p>
+
+        <div class="courses-grid">
+          <article class="course-card reveal">
+            <h3>Python</h3>
+            <p class="course-lead">Apprendre les fondamentaux et écrire ses premiers scripts utiles.</p>
+            <details class="course-content">
+              <summary>Voir le contenu du cours</summary>
+              <div class="course-details">
+                <p><strong>Objectif :</strong> partir des bases du langage et terminer par un programme Python autonome, clair et testé.</p>
+                <h4>Prérequis</h4>
+                <p>Aucun niveau en programmation n'est nécessaire. Savoir utiliser un clavier, un navigateur et gérer des fichiers suffit.</p>
+                <h4>Programme</h4>
+                <ol class="course-modules">
+                  <li><strong>Module 1 — Démarrer avec Python :</strong> préparer l'ordinateur pour écrire des instructions et demander à Python de les exécuter.
+                    <ul class="course-submodules">
+                      <li><strong>1.1 Installer les outils :</strong> installer Python et un éditeur de code, comme on prépare un cahier et un stylo.</li>
+                      <li><strong>1.2 Lancer un programme :</strong> enregistrer un fichier, l'exécuter et comprendre où apparaît le résultat.</li>
+                    </ul>
+                    <p class="module-practice"><strong>Petit exercice :</strong> afficher « Bonjour, je commence Python » et relancer le programme.</p>
+                  </li>
+                  <li><strong>Module 2 — Les informations :</strong> apprendre à stocker des nombres et des mots dans des noms faciles à retrouver.
+                    <ul class="course-submodules">
+                      <li><strong>2.1 Variables :</strong> une variable est une boîte étiquetée qui garde une information, par exemple un prénom.</li>
+                      <li><strong>2.2 Types et calculs :</strong> distinguer texte, nombre et vrai/faux ; faire une addition et afficher une phrase.</li>
+                    </ul>
+                    <p class="module-practice"><strong>Petit exercice :</strong> demander un prénom et une année de naissance, puis afficher une phrase personnalisée.</p>
+                  </li>
+                  <li><strong>Module 3 — Donner des instructions :</strong> faire choisir une action au programme et répéter une tâche automatiquement.
+                    <ul class="course-submodules">
+                      <li><strong>3.1 Conditions :</strong> « si la réponse est oui, alors… » permet au programme de prendre un chemin différent.</li>
+                      <li><strong>3.2 Répétitions :</strong> une boucle répète une instruction un certain nombre de fois ou jusqu'à une condition.</li>
+                    </ul>
+                    <p class="module-practice"><strong>Petit exercice :</strong> créer un jeu où l'utilisateur doit deviner un nombre avec des indices.</p>
+                  </li>
+                  <li><strong>Module 4 — Réutiliser ses instructions :</strong> transformer une suite d'étapes en recette qu'on peut appeler plusieurs fois.
+                    <ul class="course-submodules">
+                      <li><strong>4.1 Fonctions :</strong> donner un nom à une tâche, lui fournir des informations et récupérer son résultat.</li>
+                      <li><strong>4.2 Erreurs :</strong> lire un message d'erreur, trouver la ligne concernée et corriger une faute simple.</li>
+                    </ul>
+                    <p class="module-practice"><strong>Petit exercice :</strong> écrire une fonction qui calcule le prix total de plusieurs articles.</p>
+                  </li>
+                  <li><strong>Module 5 — Ranger plusieurs informations :</strong> choisir une manière pratique de garder une liste ou une fiche de données.
+                    <ul class="course-submodules">
+                      <li><strong>5.1 Listes :</strong> ranger plusieurs éléments dans l'ordre, les parcourir et en ajouter ou en retirer.</li>
+                      <li><strong>5.2 Dictionnaires :</strong> associer une étiquette à une valeur, comme « téléphone » associé à un numéro.</li>
+                    </ul>
+                    <p class="module-practice"><strong>Petit exercice :</strong> conserver une liste de courses et vérifier qu'un article y figure.</p>
+                  </li>
+                  <li><strong>Module 6 — Sauvegarder son travail :</strong> garder les informations après la fermeture du programme et vérifier que tout fonctionne.
+                    <ul class="course-submodules">
+                      <li><strong>6.1 Fichiers :</strong> lire et écrire du texte ; découvrir CSV pour des tableaux et JSON pour des données organisées.</li>
+                      <li><strong>6.2 Vérifications :</strong> essayer les cas habituels et les réponses inattendues, puis corriger le programme.</li>
+                    </ul>
+                    <p class="module-practice"><strong>Petit exercice :</strong> sauvegarder une liste dans un fichier et la recharger au prochain lancement.</p>
+                  </li>
+                </ol>
+                <h4>Projet final</h4>
+                <p>Créer un gestionnaire de tâches en ligne de commande : ajouter, afficher, terminer et supprimer une tâche, avec sauvegarde JSON et contrôle des saisies.</p>
+                <p><strong>Validation :</strong> exercices progressifs, défis de logique et démonstration du programme accompagné d'un court guide d'utilisation.</p>
+              </div>
+            </details>
+          </article>
+
+          <article class="course-card reveal">
+            <h3>JavaScript</h3>
+            <p class="course-lead">Rendre les interfaces dynamiques avec JavaScript moderne.</p>
+            <details class="course-content">
+              <summary>Voir le contenu du cours</summary>
+              <div class="course-details">
+                <p><strong>Objectif :</strong> créer une interface web interactive et comprendre comment JavaScript échange avec la page et les données.</p>
+                <h4>Prérequis</h4>
+                <p>Aucune expérience en programmation n'est requise. Les éléments HTML nécessaires sont présentés avec des exemples simples.</p>
+                <h4>Programme</h4>
+                <ol class="course-modules">
+                  <li><strong>Module 1 — Comprendre JavaScript :</strong> découvrir comment donner des consignes au navigateur pour rendre une page interactive.
+                    <ul class="course-submodules">
+                      <li><strong>1.1 Où s'exécute le code ?</strong> Le navigateur lit la page et JavaScript réagit aux actions du visiteur.</li>
+                      <li><strong>1.2 Premières instructions :</strong> afficher un message, créer une variable et repérer une erreur dans la console.</li>
+                    </ul>
+                    <p class="module-practice"><strong>Petit exercice :</strong> afficher un message différent selon l'heure de la journée.</p>
+                  </li>
+                  <li><strong>Module 2 — Valeurs et décisions :</strong> stocker des informations et choisir la suite des actions selon une règle.
+                    <ul class="course-submodules">
+                      <li><strong>2.1 Variables et types :</strong> distinguer un mot, un nombre et une réponse oui/non ; convertir une valeur si nécessaire.</li>
+                      <li><strong>2.2 Conditions et fonctions :</strong> écrire une règle « si/alors » et regrouper une tâche sous un nom réutilisable.</li>
+                    </ul>
+                    <p class="module-practice"><strong>Petit exercice :</strong> calculer un prix avec une réduction seulement si le panier dépasse un seuil.</p>
+                  </li>
+                  <li><strong>Module 3 — Organiser des collections :</strong> rassembler des informations pour les parcourir sans les traiter une par une.
+                    <ul class="course-submodules">
+                      <li><strong>3.1 Tableaux :</strong> ranger une liste, ajouter un élément et parcourir chaque élément.</li>
+                      <li><strong>3.2 Objets :</strong> décrire une fiche avec des propriétés, par exemple un produit avec un nom et un prix.</li>
+                    </ul>
+                    <p class="module-practice"><strong>Petit exercice :</strong> afficher une liste de produits et calculer leur prix moyen.</p>
+                  </li>
+                  <li><strong>Module 4 — Modifier une page :</strong> relier le code aux éléments HTML que le visiteur voit à l'écran.
+                    <ul class="course-submodules">
+                      <li><strong>4.1 Trouver un élément :</strong> sélectionner un titre, un bouton ou une liste avec un sélecteur compréhensible.</li>
+                      <li><strong>4.2 Mettre à jour l'affichage :</strong> changer un texte, ajouter une classe CSS ou créer une nouvelle ligne.</li>
+                    </ul>
+                    <p class="module-practice"><strong>Petit exercice :</strong> cliquer sur un bouton pour changer le texte d'un message.</p>
+                  </li>
+                  <li><strong>Module 5 — Réagir aux actions :</strong> attendre un clic ou une saisie, puis répondre clairement à l'utilisateur.
+                    <ul class="course-submodules">
+                      <li><strong>5.1 Événements :</strong> écouter un clic, une touche ou l'envoi d'un formulaire.</li>
+                      <li><strong>5.2 Formulaires :</strong> vérifier les champs, expliquer ce qui manque et afficher un résultat accessible.</li>
+                    </ul>
+                    <p class="module-practice"><strong>Petit exercice :</strong> créer un formulaire de contact qui signale les champs obligatoires oubliés.</p>
+                  </li>
+                  <li><strong>Module 6 — Garder et récupérer des données :</strong> enregistrer des informations localement ou demander des données à un service web.
+                    <ul class="course-submodules">
+                      <li><strong>6.1 Sauvegarde locale :</strong> convertir des données en JSON et les retrouver après avoir fermé la page.</li>
+                      <li><strong>6.2 Chargement distant :</strong> utiliser <code>fetch</code> pour demander des données et prévoir les délais ou erreurs de connexion.</li>
+                    </ul>
+                    <p class="module-practice"><strong>Petit exercice :</strong> créer une liste de tâches qui reste enregistrée après le rechargement.</p>
+                  </li>
+                  <li><strong>Module 7 — Tester et terminer :</strong> rechercher un problème, vérifier chaque action et rendre l'interface agréable sur téléphone.
+                    <ul class="course-submodules">
+                      <li><strong>7.1 Débogage :</strong> lire la console et utiliser des points d'arrêt pour observer les valeurs.</li>
+                      <li><strong>7.2 Contrôle final :</strong> tester clavier, messages d'erreur, petite largeur d'écran et liens.</li>
+                    </ul>
+                    <p class="module-practice"><strong>Petit exercice :</strong> demander à une autre personne d'essayer l'application et corriger un problème constaté.</p>
+                  </li>
+                </ol>
+                <h4>Projet final</h4>
+                <p>Développer une liste de tâches responsive : créer, modifier, filtrer et terminer des tâches, puis les conserver dans le navigateur.</p>
+                <p><strong>Validation :</strong> parcours utilisateur fonctionnel, messages de validation compréhensibles et contrôle clavier et mobile.</p>
+              </div>
+            </details>
+          </article>
+
+          <article class="course-card reveal">
+            <h3>HTML et CSS</h3>
+            <p class="course-lead">Concevoir des pages structurées, responsives et accessibles.</p>
+            <details class="course-content">
+              <summary>Voir le contenu du cours</summary>
+              <div class="course-details">
+                <p><strong>Objectif :</strong> concevoir et publier un site sémantique, lisible, accessible et adapté aux téléphones comme aux grands écrans.</p>
+                <h4>Prérequis</h4>
+                <p>Aucun prérequis technique. Un navigateur et un éditeur de texte suffisent pour commencer.</p>
+                <h4>Programme</h4>
+                <ol class="course-modules">
+                  <li><strong>Module 1 — Construire le squelette d'une page :</strong> utiliser HTML pour donner un ordre et un sens au contenu, comme un plan de document.
+                    <ul class="course-submodules">
+                      <li><strong>1.1 Titres et paragraphes :</strong> organiser les idées avec des titres dans le bon ordre et des paragraphes lisibles.</li>
+                      <li><strong>1.2 Sections et liens :</strong> séparer les parties d'une page et relier une page à une autre.</li>
+                    </ul>
+                    <p class="module-practice"><strong>Petit exercice :</strong> écrire une page de présentation avec un titre, trois sections et un lien.</p>
+                  </li>
+                  <li><strong>Module 2 — Ajouter des contenus utiles :</strong> afficher des listes, des images et des informations compréhensibles par tous.
+                    <ul class="course-submodules">
+                      <li><strong>2.1 Images et listes :</strong> décrire une image pour une personne qui ne la voit pas et structurer une liste.</li>
+                      <li><strong>2.2 Formulaires :</strong> associer une étiquette à chaque champ et expliquer quelle information est demandée.</li>
+                    </ul>
+                    <p class="module-practice"><strong>Petit exercice :</strong> créer un formulaire simple avec nom, adresse email et bouton d'envoi.</p>
+                  </li>
+                  <li><strong>Module 3 — Habiller la page avec CSS :</strong> choisir l'apparence du contenu sans modifier son sens.
+                    <ul class="course-submodules">
+                      <li><strong>3.1 Couleurs et textes :</strong> appliquer une couleur, une taille et une police à un élément.</li>
+                      <li><strong>3.2 Espacements et bordures :</strong> comprendre la boîte de chaque élément et laisser de l'espace autour.</li>
+                    </ul>
+                    <p class="module-practice"><strong>Petit exercice :</strong> créer une fiche de présentation avec un fond, un titre contrasté et une bordure.</p>
+                  </li>
+                  <li><strong>Module 4 — Placer les éléments :</strong> organiser les blocs sans utiliser des espaces tapés à la main.
+                    <ul class="course-submodules">
+                      <li><strong>4.1 Flexbox :</strong> aligner des éléments sur une ligne ou les empiler avec un espacement régulier.</li>
+                      <li><strong>4.2 Grid :</strong> créer une grille de cartes qui s'adapte à la place disponible.</li>
+                    </ul>
+                    <p class="module-practice"><strong>Petit exercice :</strong> disposer trois cartes en colonnes sur ordinateur puis en pile sur petit écran.</p>
+                  </li>
+                  <li><strong>Module 5 — Adapter aux téléphones :</strong> concevoir d'abord pour un petit écran, puis agrandir la mise en page.
+                    <ul class="course-submodules">
+                      <li><strong>5.1 Tailles fluides :</strong> laisser les images et les blocs rétrécir sans dépasser l'écran.</li>
+                      <li><strong>5.2 Points de rupture :</strong> changer l'organisation quand l'écran devient assez large, sans viser un seul modèle de téléphone.</li>
+                    </ul>
+                    <p class="module-practice"><strong>Petit exercice :</strong> vérifier la page à 320 px, sur un téléphone courant et sur un écran large.</p>
+                  </li>
+                  <li><strong>Module 6 — Vérifier l'accessibilité :</strong> rendre la page utilisable au clavier et facile à lire.
+                    <ul class="course-submodules">
+                      <li><strong>6.1 Navigation et focus :</strong> parcourir les liens avec Tab et repérer clairement l'élément sélectionné.</li>
+                      <li><strong>6.2 Lisibilité :</strong> vérifier le contraste, les textes alternatifs et le fonctionnement sans animation.</li>
+                    </ul>
+                    <p class="module-practice"><strong>Petit exercice :</strong> utiliser la page sans souris et corriger un élément difficile à lire.</p>
+                  </li>
+                </ol>
+                <h4>Projet final</h4>
+                <p>Réaliser un mini-portfolio comprenant accueil, présentation, compétences, projet et contact, puis le publier.</p>
+                <p><strong>Validation :</strong> vérifier la navigation clavier, le rendu à 320 px et sur ordinateur, les liens et les erreurs de validation.</p>
+              </div>
+            </details>
+          </article>
+
+          <article class="course-card reveal">
+            <h3>MySQL</h3>
+            <p class="course-lead">Modéliser et interroger des données relationnelles efficacement.</p>
+            <details class="course-content">
+              <summary>Voir le contenu du cours</summary>
+              <div class="course-details">
+                <p><strong>Objectif :</strong> transformer un besoin métier en schéma relationnel fiable, puis interroger et maintenir les données avec SQL.</p>
+                <h4>Prérequis</h4>
+                <p>Aucun langage de programmation n'est nécessaire. Une base de données sera expliquée comme un classeur composé de tableaux liés entre eux.</p>
+                <h4>Programme</h4>
+                <ol class="course-modules">
+                  <li><strong>Module 1 — Comprendre une base :</strong> organiser des informations comme dans un classeur, mais avec des règles qui évitent les confusions.
+                    <ul class="course-submodules">
+                      <li><strong>1.1 Tables, lignes, colonnes :</strong> une table ressemble à une feuille ; chaque ligne décrit un élément et chaque colonne une information.</li>
+                      <li><strong>1.2 Besoin et modèle :</strong> décider quelles informations garder pour gérer, par exemple, des produits et des fournisseurs.</li>
+                    </ul>
+                    <p class="module-practice"><strong>Petit exercice :</strong> dessiner sur papier un tableau pour cinq produits, avec nom, prix et quantité.</p>
+                  </li>
+                  <li><strong>Module 2 — Relier les informations :</strong> donner une identité unique à chaque ligne et relier les tableaux sans recopier inutilement les données.
+                    <ul class="course-submodules">
+                      <li><strong>2.1 Identifiant :</strong> utiliser une valeur unique, comme un numéro de produit, même si deux produits ont le même nom.</li>
+                      <li><strong>2.2 Liens entre tables :</strong> comprendre comment un numéro de fournisseur relie celui-ci à ses produits.</li>
+                    </ul>
+                    <p class="module-practice"><strong>Petit exercice :</strong> séparer les produits et les fournisseurs en deux tableaux puis dessiner leur lien.</p>
+                  </li>
+                  <li><strong>Module 3 — Écrire des commandes SQL :</strong> apprendre le langage qui permet de demander ou modifier une information dans MySQL.
+                    <ul class="course-submodules">
+                      <li><strong>3.1 Créer et remplir :</strong> créer une table, choisir le format d'une information et ajouter une première ligne.</li>
+                      <li><strong>3.2 Modifier sans confusion :</strong> corriger une valeur et supprimer une ligne en vérifiant d'abord laquelle est visée.</li>
+                    </ul>
+                    <p class="module-practice"><strong>Petit exercice :</strong> ajouter trois produits et modifier le prix d'un seul produit identifié.</p>
+                  </li>
+                  <li><strong>Module 4 — Retrouver les bonnes réponses :</strong> poser une question précise à la base et lire le résultat.
+                    <ul class="course-submodules">
+                      <li><strong>4.1 Choisir et filtrer :</strong> demander certaines colonnes, ne garder que les lignes qui répondent à un critère et trier le résultat.</li>
+                      <li><strong>4.2 Combiner et compter :</strong> réunir les informations liées et calculer un total, une moyenne ou un nombre d'éléments.</li>
+                    </ul>
+                    <p class="module-practice"><strong>Petit exercice :</strong> afficher les produits presque épuisés et compter les produits de chaque fournisseur.</p>
+                  </li>
+                  <li><strong>Module 5 — Éviter les erreurs et protéger les données :</strong> empêcher les incohérences et pouvoir retrouver les informations après un incident.
+                    <ul class="course-submodules">
+                      <li><strong>5.1 Règles et transactions :</strong> imposer des champs obligatoires et comprendre comment valider ou annuler un groupe de changements.</li>
+                      <li><strong>5.2 Accès et sauvegardes :</strong> donner uniquement les droits nécessaires et apprendre à créer puis restaurer une copie.</li>
+                    </ul>
+                    <p class="module-practice"><strong>Petit exercice :</strong> empêcher une quantité négative et restaurer une sauvegarde de test.</p>
+                  </li>
+                  <li><strong>Module 6 — Lire et améliorer ses requêtes :</strong> rendre les recherches plus efficaces quand les tableaux grandissent.
+                    <ul class="course-submodules">
+                      <li><strong>6.1 Index :</strong> un index fonctionne comme l'index d'un livre et aide à retrouver plus vite certaines valeurs.</li>
+                      <li><strong>6.2 Vérifier le résultat :</strong> comparer le résultat attendu à celui obtenu et repérer une recherche inutilement compliquée.</li>
+                    </ul>
+                    <p class="module-practice"><strong>Petit exercice :</strong> expliquer en mots simples une requête qui trouve les mouvements d'un produit.</p>
+                  </li>
+                </ol>
+                <h4>Projet final</h4>
+                <p>Construire une base de gestion de stock avec produits, fournisseurs et mouvements ; produire les requêtes de suivi des entrées, sorties et quantités disponibles.</p>
+                <p><strong>Validation :</strong> schéma documenté, jeu de données de test, requêtes vérifiées et procédure de sauvegarde/restauration.</p>
+              </div>
+            </details>
+          </article>
+
+          <article class="course-card reveal">
+            <h3>Intelligence artificielle</h3>
+            <p class="course-lead">Comprendre les bases de l'IA et construire un premier modèle utile.</p>
+            <details class="course-content">
+              <summary>Voir le contenu du cours</summary>
+              <div class="course-details">
+                <p><strong>Objectif :</strong> comprendre comment un programme apprend à reconnaître des exemples, puis vérifier s'il donne des réponses utiles et responsables.</p>
+                <h4>Prérequis</h4>
+                <p>Aucune expérience en programmation n'est requise. Python peut être utilisé dans les exercices guidés, mais chaque idée est d'abord expliquée sans code.</p>
+                <h4>Programme</h4>
+                <ol class="course-modules">
+                  <li><strong>Module 1 — Que signifie « intelligence artificielle » ?</strong> découvrir des exemples familiers avant de regarder le fonctionnement technique.
+                    <ul class="course-submodules">
+                      <li><strong>1.1 Exemples du quotidien :</strong> filtres anti-spam, recommandations et reconnaissance d'images ; distinguer automatisme et apprentissage.</li>
+                      <li><strong>1.2 Apprendre à partir d'exemples :</strong> comprendre qu'un modèle repère des régularités, mais ne « pense » pas comme une personne.</li>
+                    </ul>
+                    <p class="module-practice"><strong>Petit exercice :</strong> classer des exemples entre règle écrite par une personne et modèle entraîné avec des exemples.</p>
+                  </li>
+                  <li><strong>Module 2 — Comprendre les données :</strong> examiner les exemples qui servent à apprendre, comme on vérifie les ingrédients d'une recette.
+                    <ul class="course-submodules">
+                      <li><strong>2.1 Lignes et colonnes :</strong> lire un tableau où chaque ligne est un exemple et chaque colonne une caractéristique.</li>
+                      <li><strong>2.2 Qualité :</strong> repérer informations manquantes, erreurs de saisie et données qui ne devraient pas être utilisées.</li>
+                    </ul>
+                    <p class="module-practice"><strong>Petit exercice :</strong> repérer les erreurs dans un petit tableau fictif et expliquer pourquoi elles fausseraient le résultat.</p>
+                  </li>
+                  <li><strong>Module 3 — Préparer un apprentissage équitable :</strong> réserver des exemples pour vérifier que le modèle ne fait pas que mémoriser.
+                    <ul class="course-submodules">
+                      <li><strong>3.1 Entraînement et test :</strong> séparer les exemples d'apprentissage de ceux qui servent à contrôler le résultat.</li>
+                      <li><strong>3.2 Biais des exemples :</strong> comprendre qu'un jeu de données incomplet peut produire des réponses injustes ou trompeuses.</li>
+                    </ul>
+                    <p class="module-practice"><strong>Petit exercice :</strong> expliquer pourquoi il ne faut pas montrer les réponses du test au modèle avant l'évaluation.</p>
+                  </li>
+                  <li><strong>Module 4 — Découvrir les modèles :</strong> comparer deux types de problèmes avec des mots simples et un exemple guidé.
+                    <ul class="course-submodules">
+                      <li><strong>4.1 Classification :</strong> choisir une catégorie, par exemple « message normal » ou « courrier indésirable ».</li>
+                      <li><strong>4.2 Prédiction d'un nombre :</strong> estimer une valeur, par exemple un temps ou un prix, et comprendre pourquoi ce n'est qu'une estimation.</li>
+                    </ul>
+                    <p class="module-practice"><strong>Petit exercice :</strong> décider quel type de modèle correspond à trois questions données.</p>
+                  </li>
+                  <li><strong>Module 5 — Mesurer la qualité :</strong> vérifier les bonnes et les mauvaises réponses au lieu de se fier à une seule impression.
+                    <ul class="course-submodules">
+                      <li><strong>5.1 Comparer à une référence :</strong> vérifier si le modèle fait mieux qu'une réponse simple ou qu'un choix au hasard.</li>
+                      <li><strong>5.2 Lire les erreurs :</strong> distinguer une alerte oubliée d'une fausse alerte et choisir une mesure adaptée au problème.</li>
+                    </ul>
+                    <p class="module-practice"><strong>Petit exercice :</strong> discuter du risque d'une erreur pour un filtre anti-spam et pour une alerte médicale fictive.</p>
+                  </li>
+                  <li><strong>Module 6 — Utiliser l'IA avec prudence :</strong> savoir quand demander une vérification humaine et comment protéger les personnes.
+                    <ul class="course-submodules">
+                      <li><strong>6.1 Limites et confiance :</strong> comprendre qu'un modèle peut se tromper, même lorsqu'il répond avec assurance.</li>
+                      <li><strong>6.2 Confidentialité et éthique :</strong> éviter les données personnelles non autorisées et présenter les limites clairement.</li>
+                    </ul>
+                    <p class="module-practice"><strong>Petit exercice :</strong> rédiger une courte fiche expliquant à qui le modèle peut servir et dans quels cas il ne faut pas l'utiliser seul.</p>
+                  </li>
+                </ol>
+                <h4>Projet final</h4>
+                <p>Étudier un petit jeu de données public, justifier le nettoyage, entraîner un modèle de référence et présenter ses résultats ainsi que ses limites.</p>
+                <p><strong>Validation :</strong> notebook reproductible, graphiques lisibles et conclusion compréhensible par un non-spécialiste. Aucun résultat de prédiction n'est présenté comme une certitude.</p>
+              </div>
+            </details>
+          </article>
+
+          <article class="course-card reveal">
+            <h3>Programmation professionnelle</h3>
+            <p class="course-lead">Produire du code lisible, testé et maintenable en équipe.</p>
+            <details class="course-content">
+              <summary>Voir le contenu du cours</summary>
+              <div class="course-details">
+                <p><strong>Objectif :</strong> apprendre une méthode de travail qui permet de construire un programme clair, vérifié et facile à faire évoluer, même en équipe.</p>
+                <h4>Prérequis</h4>
+                <p>Aucun diplôme ni langage particulier n'est obligatoire. Les bases (instruction, variable et fonction) sont revues au début ; les exercices utilisent C, Java ou Python selon le groupe.</p>
+                <h4>Programme</h4>
+                <ol class="course-modules">
+                  <li><strong>Module 1 — Passer d'une idée à des étapes :</strong> expliquer un problème avec ses propres mots avant de demander à l'ordinateur de le résoudre.
+                    <ul class="course-submodules">
+                      <li><strong>1.1 Décomposer :</strong> transformer une grande tâche en petites actions simples, dans l'ordre.</li>
+                      <li><strong>1.2 Lire un programme :</strong> revoir instruction, variable et fonction avec des exemples du quotidien.</li>
+                    </ul>
+                    <p class="module-practice"><strong>Petit exercice :</strong> décrire les étapes d'une calculatrice avant d'écrire une seule ligne de code.</p>
+                  </li>
+                  <li><strong>Module 2 — Organiser les informations :</strong> choisir comment garder les données pour que le programme puisse les retrouver.
+                    <ul class="course-submodules">
+                      <li><strong>2.1 Listes et fiches :</strong> comparer une liste d'éléments à une fiche qui regroupe les informations d'un seul objet.</li>
+                      <li><strong>2.2 Choisir une structure :</strong> sélectionner la forme la plus simple selon les questions auxquelles le programme doit répondre.</li>
+                    </ul>
+                    <p class="module-practice"><strong>Petit exercice :</strong> choisir comment ranger les noms, prix et quantités d'un petit stock.</p>
+                  </li>
+                  <li><strong>Module 3 — Écrire du code facile à modifier :</strong> séparer les responsabilités au lieu de tout mettre dans un seul bloc.
+                    <ul class="course-submodules">
+                      <li><strong>3.1 Fonctions :</strong> créer une petite action réutilisable et lui donner un nom qui annonce son rôle.</li>
+                      <li><strong>3.2 Fichiers et erreurs :</strong> ranger le programme en parties et prévoir quoi faire si une saisie est invalide.</li>
+                    </ul>
+                    <p class="module-practice"><strong>Petit exercice :</strong> découper une longue procédure en trois fonctions nommées clairement.</p>
+                  </li>
+                  <li><strong>Module 4 — Vérifier avant de livrer :</strong> comparer le résultat du programme à ce qu'on attend réellement.
+                    <ul class="course-submodules">
+                      <li><strong>4.1 Tests :</strong> essayer une valeur ordinaire, une valeur vide et une valeur limite.</li>
+                      <li><strong>4.2 Débogage :</strong> reproduire une erreur, observer les valeurs et corriger une cause à la fois.</li>
+                    </ul>
+                    <p class="module-practice"><strong>Petit exercice :</strong> écrire trois scénarios de test pour une fonction qui calcule un total.</p>
+                  </li>
+                  <li><strong>Module 5 — Garder l'historique du code :</strong> comprendre comment Git enregistre les changements, comme un historique de versions d'un document.
+                    <ul class="course-submodules">
+                      <li><strong>5.1 Enregistrer un changement :</strong> créer des commits compréhensibles et retrouver une ancienne version.</li>
+                      <li><strong>5.2 Travailler à plusieurs :</strong> utiliser une branche, comparer une modification et commenter le travail d'un collègue.</li>
+                    </ul>
+                    <p class="module-practice"><strong>Petit exercice :</strong> apporter une correction sur une branche séparée et expliquer ce qui a changé.</p>
+                  </li>
+                  <li><strong>Module 6 — Préparer une livraison :</strong> permettre à une autre personne d'installer, tester et comprendre le programme.
+                    <ul class="course-submodules">
+                      <li><strong>6.1 Guide de démarrage :</strong> noter les outils nécessaires, les étapes de lancement et les limites connues.</li>
+                      <li><strong>6.2 Démonstration :</strong> présenter le besoin, le résultat, les tests effectués et une amélioration possible.</li>
+                    </ul>
+                    <p class="module-practice"><strong>Petit exercice :</strong> demander à une personne de suivre le guide sans aide et corriger les étapes confuses.</p>
+                  </li>
+                </ol>
+                <h4>Projet final</h4>
+                <p>Réaliser en équipe ou individuellement une application console ou web de petite taille, de la spécification à la démonstration.</p>
+                <p><strong>Validation :</strong> dépôt Git lisible, README d'installation, tests sur les fonctionnalités essentielles et revue d'une amélioration proposée.</p>
+              </div>
+            </details>
+          </article>
+
+          <article class="course-card reveal">
+            <h3>Maîtrise de Claude</h3>
+            <p class="course-lead">Utiliser Claude avec précision pour analyser, coder et documenter.</p>
+            <details class="course-content">
+              <summary>Voir le contenu du cours</summary>
+              <div class="course-details">
+                <p><strong>Objectif :</strong> utiliser Claude comme assistant de travail avec des consignes précises, des résultats contrôlés et une protection adaptée des informations.</p>
+                <h4>Prérequis</h4>
+                <p>Aucun prérequis technique. Un compte Claude et un exercice professionnel ou scolaire à traiter sont utiles ; certaines fonctions peuvent dépendre de l'offre utilisée.</p>
+                <h4>Programme</h4>
+                <ol class="course-modules">
+                  <li><strong>Module 1 — Faire une demande claire :</strong> apprendre à dire à l'assistant ce qu'on veut, comme on brieferait un collègue.
+                    <ul class="course-submodules">
+                      <li><strong>1.1 Donner le contexte :</strong> expliquer la situation, le public visé et le résultat qu'on souhaite obtenir.</li>
+                      <li><strong>1.2 Poser des limites :</strong> préciser la longueur, le ton et les éléments qui ne doivent pas être inventés.</li>
+                    </ul>
+                    <p class="module-practice"><strong>Petit exercice :</strong> transformer « aide-moi pour mon CV » en une demande avec poste visé et format souhaité.</p>
+                  </li>
+                  <li><strong>Module 2 — Organiser la réponse :</strong> demander une réponse facile à lire et à vérifier plutôt qu'un long texte vague.
+                    <ul class="course-submodules">
+                      <li><strong>2.1 Choisir un format :</strong> demander une liste, un tableau, un plan ou un brouillon selon le besoin.</li>
+                      <li><strong>2.2 Utiliser un exemple :</strong> montrer un exemple de résultat attendu et dire ce qu'il faut en reprendre.</li>
+                    </ul>
+                    <p class="module-practice"><strong>Petit exercice :</strong> faire produire une liste d'étapes et vérifier que chaque étape commence par une action.</p>
+                  </li>
+                  <li><strong>Module 3 — Améliorer une réponse :</strong> avancer en plusieurs échanges au lieu d'attendre un résultat parfait au premier essai.
+                    <ul class="course-submodules">
+                      <li><strong>3.1 Demander un brouillon :</strong> faire proposer un plan, puis corriger le plan avant de développer le texte.</li>
+                      <li><strong>3.2 Affiner :</strong> préciser ce qui manque et demander une nouvelle version sans perdre le contexte utile.</li>
+                    </ul>
+                    <p class="module-practice"><strong>Petit exercice :</strong> améliorer un email trop long en trois petites demandes successives.</p>
+                  </li>
+                  <li><strong>Module 4 — Comprendre un document :</strong> utiliser un texte fourni pour en extraire les éléments utiles, sans confondre résumé et preuve.
+                    <ul class="course-submodules">
+                      <li><strong>4.1 Résumer :</strong> demander les idées principales avec des mots simples et conserver les noms ou dates importants.</li>
+                      <li><strong>4.2 Vérifier dans la source :</strong> demander où se trouve l'information et retourner au document pour la confirmer.</li>
+                    </ul>
+                    <p class="module-practice"><strong>Petit exercice :</strong> résumer un texte public d'une page et vérifier chaque date dans le texte d'origine.</p>
+                  </li>
+                  <li><strong>Module 5 — Se faire aider en informatique :</strong> utiliser l'assistant pour comprendre un concept ou une erreur sans lui confier aveuglément son travail.
+                    <ul class="course-submodules">
+                      <li><strong>5.1 Explications progressives :</strong> demander une explication sans jargon, puis demander un exemple du quotidien.</li>
+                      <li><strong>5.2 Code accompagné :</strong> demander ce que fait un extrait, quelles erreurs peuvent arriver et comment tester le résultat.</li>
+                    </ul>
+                    <p class="module-practice"><strong>Petit exercice :</strong> demander l'explication d'un court extrait de code et résumer l'explication avec ses propres mots.</p>
+                  </li>
+                  <li><strong>Module 6 — Vérifier et protéger ses informations :</strong> reconnaître les limites de l'assistant et décider ce qu'on peut partager.
+                    <ul class="course-submodules">
+                      <li><strong>6.1 Contrôle des réponses :</strong> vérifier les faits importants auprès d'une source fiable et signaler les incertitudes.</li>
+                      <li><strong>6.2 Confidentialité :</strong> retirer noms, mots de passe et informations personnelles avant d'envoyer un document.</li>
+                    </ul>
+                    <p class="module-practice"><strong>Petit exercice :</strong> relire une demande et remplacer chaque donnée privée par un exemple fictif.</p>
+                  </li>
+                </ol>
+                <h4>Projet final</h4>
+                <p>Préparer un dossier de consignes réutilisables pour une tâche concrète : analyser un document non sensible, produire un résumé structuré et vérifier chaque conclusion dans la source.</p>
+                <p><strong>Validation :</strong> comparer la réponse aux critères définis, relever les erreurs ou incertitudes et présenter une version corrigée.</p>
+              </div>
+            </details>
+          </article>
+
+          <article class="course-card reveal">
+            <h3>Maîtrise de ChatGPT</h3>
+            <p class="course-lead">Construire des demandes efficaces et automatiser des tâches répétitives.</p>
+            <details class="course-content">
+              <summary>Voir le contenu du cours</summary>
+              <div class="course-details">
+                <p><strong>Objectif :</strong> utiliser ChatGPT pour rédiger, analyser et assister le travail technique, tout en gardant le contrôle sur les résultats.</p>
+                <h4>Prérequis</h4>
+                <p>Aucun prérequis technique. Les outils et fonctionnalités accessibles peuvent varier selon le compte et évoluer dans le temps.</p>
+                <h4>Programme</h4>
+                <ol class="course-modules">
+                  <li><strong>Module 1 — Poser la bonne question :</strong> expliquer son besoin clairement, même si on ne connaît pas les mots techniques.
+                    <ul class="course-submodules">
+                      <li><strong>1.1 Décrire la tâche :</strong> indiquer ce qu'on essaie de faire, ce qui bloque et le résultat souhaité.</li>
+                      <li><strong>1.2 Ajouter le contexte utile :</strong> préciser le public, le ton, la longueur ou les contraintes importantes.</li>
+                    </ul>
+                    <p class="module-practice"><strong>Petit exercice :</strong> demander une explication d'un sujet difficile pour un enfant, puis pour un collègue.</p>
+                  </li>
+                  <li><strong>Module 2 — Rédiger et résumer :</strong> transformer un brouillon ou un document en contenu plus clair, sans perdre son sens.
+                    <ul class="course-submodules">
+                      <li><strong>2.1 Choisir le ton :</strong> distinguer un email professionnel, une annonce courte et une explication pédagogique.</li>
+                      <li><strong>2.2 Séparer faits et idées :</strong> identifier ce qui vient du texte donné et ce qui est une proposition de l'assistant.</li>
+                    </ul>
+                    <p class="module-practice"><strong>Petit exercice :</strong> transformer une note désordonnée en résumé de cinq lignes, puis contrôler chaque information.</p>
+                  </li>
+                  <li><strong>Module 3 — Poser des questions sur des données :</strong> vérifier des calculs simples et comprendre ce qu'un tableau permet réellement de conclure.
+                    <ul class="course-submodules">
+                      <li><strong>3.1 Formuler une question :</strong> préciser la période, les colonnes et l'unité utilisée, par exemple francs ou quantité.</li>
+                      <li><strong>3.2 Contrôler le résultat :</strong> demander les étapes du calcul et refaire un contrôle sur quelques lignes.</li>
+                    </ul>
+                    <p class="module-practice"><strong>Petit exercice :</strong> calculer une moyenne à partir de valeurs fictives et vérifier le calcul à la main.</p>
+                  </li>
+                  <li><strong>Module 4 — Comprendre une réponse technique :</strong> demander de l'aide sur un problème sans copier une solution qu'on ne comprend pas.
+                    <ul class="course-submodules">
+                      <li><strong>4.1 Expliquer un message :</strong> donner l'erreur et ce qu'on faisait, puis demander une explication en langage simple.</li>
+                      <li><strong>4.2 Tester une proposition :</strong> demander un exemple de test et vérifier la solution dans un environnement sans risque.</li>
+                    </ul>
+                    <p class="module-practice"><strong>Petit exercice :</strong> demander deux explications différentes d'une erreur fictive et choisir celle qu'on peut vérifier.</p>
+                  </li>
+                  <li><strong>Module 5 — Réutiliser une méthode :</strong> créer une procédure claire pour une tâche répétée au lieu de recommencer à zéro.
+                    <ul class="course-submodules">
+                      <li><strong>5.1 Modèle de demande :</strong> conserver des champs à remplir pour l'objectif, le contexte et le format attendu.</li>
+                      <li><strong>5.2 Contrôle étape par étape :</strong> vérifier chaque résultat intermédiaire avant de passer à l'étape suivante.</li>
+                    </ul>
+                    <p class="module-practice"><strong>Petit exercice :</strong> préparer un modèle réutilisable pour rédiger le compte rendu d'une réunion fictive.</p>
+                  </li>
+                  <li><strong>Module 6 — Vérifier et protéger :</strong> utiliser l'assistant comme aide, pas comme source infaillible.
+                    <ul class="course-submodules">
+                      <li><strong>6.1 Vérifier les faits :</strong> recouper chiffres, citations et informations importantes avec une source fiable.</li>
+                      <li><strong>6.2 Protéger les données :</strong> ne pas transmettre mot de passe, dossier privé ou information confidentielle sans autorisation.</li>
+                    </ul>
+                    <p class="module-practice"><strong>Petit exercice :</strong> repérer dans un exemple ce qui doit être vérifié et ce qui doit être retiré avant l'envoi.</p>
+                  </li>
+                </ol>
+                <h4>Projet final</h4>
+                <p>Créer un assistant de travail documenté pour une tâche répétitive : définir les entrées, les consignes, le format attendu et les vérifications avant utilisation.</p>
+                <p><strong>Validation :</strong> tester le modèle sur plusieurs exemples, corriger ses ambiguïtés et indiquer les situations où une vérification humaine est obligatoire.</p>
+              </div>
+            </details>
+          </article>
+
+          <article class="course-card reveal">
+            <h3>Cybersécurité fondamentale</h3>
+            <p class="course-lead">Identifier les risques et appliquer les bases d'une défense réseau.</p>
+            <details class="course-content">
+              <summary>Voir le contenu du cours</summary>
+              <div class="course-details">
+                <p><strong>Objectif :</strong> acquérir les réflexes de défense essentiels pour protéger un poste et un petit réseau, dans un cadre légal et autorisé.</p>
+                <h4>Prérequis</h4>
+                <p>Savoir utiliser un ordinateur est suffisant. Les manipulations réseau restent limitées à une maquette personnelle ou à un environnement explicitement autorisé.</p>
+                <h4>Programme</h4>
+                <ol class="course-modules">
+                  <li><strong>Module 1 — Comprendre le cadre :</strong> savoir ce qu'on protège et obtenir l'autorisation avant toute vérification technique.
+                    <ul class="course-submodules">
+                      <li><strong>1.1 Informations et risques :</strong> reconnaître les données importantes, qui doit y accéder et ce qui pourrait mal se passer.</li>
+                      <li><strong>1.2 Autorisation :</strong> travailler uniquement sur ses appareils ou ceux pour lesquels on a reçu une permission claire.</li>
+                    </ul>
+                    <p class="module-practice"><strong>Petit exercice :</strong> rédiger une liste des appareils de son propre laboratoire et des contrôles autorisés.</p>
+                  </li>
+                  <li><strong>Module 2 — Comprendre un réseau :</strong> apprendre comment les appareils communiquent et pourquoi certaines règles les protègent.
+                    <ul class="course-submodules">
+                      <li><strong>2.1 Adresse et nom :</strong> une adresse IP identifie un appareil sur le réseau ; le DNS associe un nom à une adresse.</li>
+                      <li><strong>2.2 Services et pare-feu :</strong> comprendre qu'un port correspond à une porte de service et qu'un pare-feu filtre les échanges.</li>
+                    </ul>
+                    <p class="module-practice"><strong>Petit exercice :</strong> dessiner un réseau domestique et expliquer le rôle du routeur et du Wi-Fi.</p>
+                  </li>
+                  <li><strong>Module 3 — Protéger ses comptes et son ordinateur :</strong> réduire les risques avec des gestes simples et réguliers.
+                    <ul class="course-submodules">
+                      <li><strong>3.1 Mises à jour et comptes :</strong> installer les mises à jour et utiliser un compte standard pour les tâches quotidiennes.</li>
+                      <li><strong>3.2 Mots de passe et double vérification :</strong> créer des mots de passe uniques et ajouter une confirmation en deux étapes.</li>
+                    </ul>
+                    <p class="module-practice"><strong>Petit exercice :</strong> établir une liste de contrôle pour sécuriser un ordinateur personnel, sans partager aucun mot de passe.</p>
+                  </li>
+                  <li><strong>Module 4 — Repérer les pièges courants :</strong> reconnaître les messages et comportements qui cherchent à tromper l'utilisateur.
+                    <ul class="course-submodules">
+                      <li><strong>4.1 Hameçonnage :</strong> vérifier l'expéditeur, les liens et les demandes urgentes avant de cliquer ou répondre.</li>
+                      <li><strong>4.2 Logiciels et Wi-Fi :</strong> installer des applications depuis des sources fiables et éviter les connexions non protégées pour les opérations sensibles.</li>
+                    </ul>
+                    <p class="module-practice"><strong>Petit exercice :</strong> repérer les indices suspects dans un faux email préparé pour le cours.</p>
+                  </li>
+                  <li><strong>Module 5 — Observer sans attaquer :</strong> apprendre à vérifier son propre laboratoire et lire des informations de diagnostic.
+                    <ul class="course-submodules">
+                      <li><strong>5.1 Inventaire :</strong> noter les appareils connus et comparer la liste uniquement sur le réseau autorisé.</li>
+                      <li><strong>5.2 Journaux :</strong> lire les événements de connexion et repérer une activité inhabituelle sans tenter d'exploiter un système.</li>
+                    </ul>
+                    <p class="module-practice"><strong>Petit exercice :</strong> analyser un journal d'exemple et relever les heures et événements à vérifier.</p>
+                  </li>
+                  <li><strong>Module 6 — Se préparer à un incident :</strong> limiter les dégâts et savoir à qui demander de l'aide.
+                    <ul class="course-submodules">
+                      <li><strong>6.1 Sauvegarde et chiffrement :</strong> conserver une copie séparée des fichiers importants et protéger les appareils perdus ou volés.</li>
+                      <li><strong>6.2 Réaction :</strong> signaler rapidement le problème, préserver les informations utiles et suivre la procédure de l'organisation.</li>
+                    </ul>
+                    <p class="module-practice"><strong>Petit exercice :</strong> préparer un plan simple pour réagir à la perte d'un ordinateur de laboratoire.</p>
+                  </li>
+                </ol>
+                <h4>Projet final</h4>
+                <p>Établir une fiche de sécurité pour un petit réseau de laboratoire : inventaire, risques prioritaires, mesures de protection et procédure de sauvegarde.</p>
+                <p><strong>Validation :</strong> présenter les choix défensifs et les résultats des contrôles autorisés, sans tenter d'exploiter de système ni d'accéder à des données tierces.</p>
+              </div>
+            </details>
+          </article>
+        </div>
+
+        <p class="section-note">
+          Chaque parcours peut être adapté à un niveau débutant ou intermédiaire. Pour échanger sur un cours ou proposer une formation, <a href="#contact">écris-moi</a>.
+        </p>
+      </div>
+    </section>
+
+    <!-- 05. Contact -->
+    <section id="contact" class="section section-alt">
+      <div class="container contact reveal">
+        <h2 class="section-title"><span>05.</span> Contact</h2>
+        <p>Disponible pour un stage, une alternance ou une mission en télétravail.</p>
+
+        <p class="email">hounyevoufaustin@gmail.com</p>
+        <div class="contact-actions">
+          <a class="btn btn-outline" href="mailto:hounyevoufaustin@gmail.com?subject=Opportunit%C3%A9%20de%20t%C3%A9l%C3%A9travail">Envoyer un email</a>
+          <a class="btn btn-whatsapp" href="https://wa.me/2290157425336?text=Bonjour%20Faustin%2C%20je%20viens%20de%20consulter%20votre%20portfolio%20et%20souhaite%20%C3%A9changer%20avec%20vous.">M’écrire sur WhatsApp</a>
+          <button class="btn btn-outline" id="copy-email" type="button" data-email="hounyevoufaustin@gmail.com">Copier l'adresse</button>
+        </div>
+        <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
+
+        <ul class="social">
+          <li><a href="mailto:hounyevoufaustin@gmail.com">Email professionnel</a></li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year">2026</span> HOUNYEVOU Z. T. Faustin · Site réalisé en HTML, CSS et JavaScript</p>
+  </footer>
+
+  <!-- Bouton flottant pour contacter directement -->
+  <a class="contact-float" href="#contact">Me contacter</a>
+
+  <button class="back-to-top" id="back-to-top" type="button" aria-label="Revenir en haut de la page">↑</button>
+
+</body>
+</html>
